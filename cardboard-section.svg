@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640">
+  <title>PewCB · Cardboard housing</title>
+  <defs>
+    <pattern id="mesh" width="32" height="80" x="180" y="122" patternUnits="userSpaceOnUse">
+      <path d="M0 78 16 2 32 78" fill="none" stroke="#087e82" stroke-width="4" stroke-linejoin="round"/>
+    </pattern>
+    <pattern id="fibres" width="32" height="22" patternUnits="userSpaceOnUse">
+      <rect width="32" height="22" fill="#e1d5fa"/>
+      <path d="m2 4 10 5m3 10 12-6M21 2l8 4M4 20l4-5" stroke="#a58acc" stroke-width="2"/>
+    </pattern>
+    <pattern id="carbon" width="64" height="168" x="180" y="266" patternUnits="userSpaceOnUse">
+      <path d="M0 162 32 6 64 162" stroke="#263349" stroke-width="12" fill="none" stroke-linejoin="round"/>
+      <path d="M0 162 32 6 64 162" stroke="#a6b4c8" stroke-width="4" stroke-dasharray="3 5" fill="none"/>
+    </pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 6 3 0 6Z" fill="#0086be"/>
+    </marker>
+    <g id="side">
+      <rect x="170" y="60" width="100" height="34" fill="#3656ae"/>
+      <path fill="#ef5229" d="M175 94H260V100H175ZM180 110H260V122H180Z"/>
+      <path fill="#d59936" d="M260 100H170V492H324V482H180V110H260Z"/>
+      <rect x="292" y="492" width="32" height="10" fill="#ef5229"/>
+      <path fill="#167451" d="M170 502H324V470H340V540H310V526H170Z"/>
+      <path fill="#e54978" d="M250 526H310V540H340L375 555H345L302 542H250Z"/>
+    </g>
+  </defs>
+  <rect width="1000" height="640" rx="16" fill="#f7f9fd"/>
+  <rect x="180" y="122" width="640" height="312" fill="white"/>
+  <rect x="180" y="122" width="640" height="80" fill="url(#mesh)"/>
+  <rect x="180" y="202" width="640" height="64" fill="url(#fibres)"/>
+  <rect x="180" y="266" width="640" height="168" fill="url(#carbon)"/>
+  <path fill="#d7f2ff" d="M180 434H820V482H660V540H340V482H180Z"/>
+  <use href="#side"/>
+  <use href="#side" transform="translate(1000 0) scale(-1 1)"/>
+  <g fill="none" stroke="#0086be" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M340 54V106"/><path d="M500 54V106"/><path d="M660 54V106"/>
+    <path d="M240 458H370Q421 458 421 503V550"/>
+    <path d="M732 458H630Q579 458 579 503V550"/>
+    <path d="M500 443V558"/>
+  </g>
+  <g stroke="#46556d" stroke-width="2" fill="none">
+    <path d="M170 52V19M830 52V19M170 27H438M562 27H830M163 34l14-14M823 34l14-14"/>
+    <path d="M830 100H895M830 492H895M880 100V492M873 107l14-14M873 499l14-14"/>
+    <path d="M324 561V607M676 561V607M324 598H414M586 598H676M317 605l14-14M669 605l14-14"/>
+    <path d="M86 76H186M86 262H175M86 438H119L157 497H308M86 514H204M86 570H200L277 534"/>
+  </g>
+  <g fill="#25344a">
+    <circle cx="186" cy="76" r="4"/><circle cx="175" cy="262" r="4"/>
+    <circle cx="308" cy="497" r="4"/><circle cx="204" cy="514" r="4"/><circle cx="277" cy="534" r="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <g stroke="white" stroke-width="3">
+      <circle cx="65" cy="76" r="21" fill="#3656ae"/>
+      <circle cx="65" cy="262" r="21" fill="#956300"/>
+      <circle cx="65" cy="438" r="21" fill="#bf3916"/>
+      <circle cx="768" cy="162" r="21" fill="#087e82"/>
+      <circle cx="768" cy="234" r="21" fill="#7953af"/>
+      <circle cx="768" cy="350" r="21" fill="#263349"/>
+      <circle cx="768" cy="458" r="21" fill="#006b98"/>
+      <circle cx="65" cy="514" r="21" fill="#167451"/>
+      <circle cx="65" cy="570" r="21" fill="#bb2455"/>
+    </g>
+    <g fill="white">
+      <text x="65" y="84">1</text><text x="65" y="270">2</text><text x="65" y="446">3</text>
+      <text x="768" y="170">4</text><text x="768" y="242">5</text><text x="768" y="358">6</text>
+      <text x="768" y="466">7</text><text x="65" y="522">8</text><text x="65" y="578">9</text>
+      <rect x="626" y="142" width="110" height="40" rx="8"/>
+      <rect x="626" y="214" width="110" height="40" rx="8"/>
+      <rect x="626" y="330" width="110" height="40" rx="8"/>
+    </g>
+    <text x="681" y="170" fill="#087e82">10 mm</text>
+    <text x="681" y="242" fill="#654196">8 mm</text>
+    <text x="681" y="358" fill="#263349">21 mm*</text>
+    <text x="681" y="466" fill="#006b98">6 mm</text>
+    <text x="500" y="35" fill="#25344a">100 mm</text>
+    <text x="939" y="304" fill="#25344a">45 mm</text>
+    <text x="500" y="606" fill="#25344a">Ø 53.50 mm</text>
+  </g>
+</svg>

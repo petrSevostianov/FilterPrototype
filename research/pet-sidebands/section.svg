@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -50 1000 650" width="1000" height="650">
+  <title>PewCB · PET sidebands</title>
+  <defs>
+    <pattern id="mesh" width="32" height="80" patternUnits="userSpaceOnUse" x="204" y="100">
+      <path d="M0 78 16 2 32 78" fill="none" stroke="#087e82" stroke-width="4" stroke-linejoin="round"/>
+    </pattern>
+    <pattern id="fibres" width="32" height="22" patternUnits="userSpaceOnUse">
+      <rect width="32" height="22" fill="#e1d5fa"/>
+      <path d="m2 4 10 5m3 10 12-6M21 2l8 4M4 20l4-5" stroke="#a58acc" stroke-width="2"/>
+    </pattern>
+    <pattern id="carbon" width="64" height="168" patternUnits="userSpaceOnUse" x="212" y="244">
+      <path d="M0 162 32 6 64 162" stroke="#263349" stroke-width="12" fill="none" stroke-linejoin="round"/>
+      <path d="M0 162 32 6 64 162" stroke="#a6b4c8" stroke-width="4" stroke-dasharray="3 5" fill="none"/>
+    </pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 6 3 0 6Z" fill="#0086be"/>
+    </marker>
+    <g id="wall">
+      <path fill="#3656ae" d="M172 60H255V100H196V84H180V100H172Z"/>
+      <path fill="#167451" d="M172 444H180V460H196V444H204V460H356V508H328V484H172Z"/>
+      <path fill="#e54978" d="M268 484H328V508H356L392 520H363L324 500H268Z"/>
+      <rect x="180" y="84" width="16" height="376" fill="#e6ac24"/>
+      <rect x="196" y="100" width="8" height="312" fill="#ef5229"/>
+    </g>
+  </defs>
+  <rect y="-50" width="1000" height="650" rx="16" fill="#f7f9fd"/>
+  <path fill="white" d="M204 100H796V450H204Z"/>
+  <path fill="#d7f2ff" d="M196 412H804V460H644V508H356V460H196Z"/>
+  <rect x="204" y="100" width="592" height="80" fill="url(#mesh)"/>
+  <rect x="204" y="180" width="592" height="64" fill="url(#fibres)"/>
+  <rect x="204" y="244" width="592" height="168" fill="url(#carbon)"/>
+  <use href="#wall"/>
+  <use href="#wall" transform="translate(1000 0) scale(-1 1)"/>
+  <g fill="none" stroke="#0086be" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M340 22V81"/><path d="M500 22V81"/><path d="M660 22V81"/>
+    <path d="M270 436H375Q435 436 435 484V520"/>
+    <path d="M730 436H625Q565 436 565 484V520"/>
+    <path d="M500 420V532"/>
+  </g>
+  <g stroke="#46556d" stroke-width="2" fill="none">
+    <path d="M172 53V-18M828 53V-18M172 -10H438M562 -10H828M165 -3l14-14M821 -3l14-14"/>
+    <path d="M180 460V490M820 460V490" stroke="white" stroke-dasharray="4 3"/>
+    <path d="M180 490V574M820 490V574M180 566H438M562 566H820M173 573l14-14M813 573l14-14"/>
+    <path d="M255 60H277M255 100H277M270 60V100M356 460H378M356 508H378M371 460V508"/>
+    <path d="M85 86H130L195 73M85 163H188M85 285H200M85 466H204M85 514H230L289 492"/>
+    <path d="M828 84H894M828 100H894M804 412H894M828 460H894" stroke-dasharray="5 4"/>
+    <path d="M880 84V460M875 89l10-10M875 105l10-10M873 419l14-14M873 467l14-14"/>
+  </g>
+  <g fill="#25344a">
+    <circle cx="195" cy="73" r="4"/><circle cx="188" cy="163" r="4"/>
+    <circle cx="200" cy="285" r="4"/><circle cx="204" cy="466" r="4"/><circle cx="289" cy="492" r="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <g stroke="white" stroke-width="3">
+      <circle cx="65" cy="86" r="21" fill="#3656ae"/>
+      <circle cx="65" cy="163" r="21" fill="#956300"/>
+      <circle cx="65" cy="285" r="21" fill="#bf3916"/>
+      <circle cx="747" cy="140" r="21" fill="#087e82"/>
+      <circle cx="747" cy="210" r="21" fill="#7953af"/>
+      <circle cx="747" cy="310" r="21" fill="#263349"/>
+      <circle cx="747" cy="436" r="21" fill="#006b98"/>
+      <circle cx="65" cy="466" r="21" fill="#167451"/>
+      <circle cx="65" cy="514" r="21" fill="#bb2455"/>
+    </g>
+    <g fill="white">
+      <text x="65" y="94">1</text><text x="65" y="171">2</text><text x="65" y="293">3</text>
+      <text x="747" y="148">4</text><text x="747" y="218">5</text><text x="747" y="318">6</text>
+      <text x="747" y="444">7</text><text x="65" y="474">8</text><text x="65" y="522">9</text>
+    </g>
+    <rect x="608" y="120" width="110" height="40" rx="8" fill="white"/>
+    <text x="663" y="148" fill="#087e82">10 mm</text>
+    <rect x="608" y="190" width="110" height="40" rx="8" fill="white"/>
+    <text x="663" y="218" fill="#654196">8 mm</text>
+    <rect x="608" y="290" width="110" height="40" rx="8" fill="white"/>
+    <text x="663" y="318" fill="#263349">21 mm</text>
+    <text x="939" y="100" fill="#006b98">2 mm</text>
+    <text x="939" y="264" fill="#bf3916">39 mm</text>
+    <text x="939" y="444" fill="#006b98">6 mm</text>
+    <text x="500" y="-2" fill="#25344a">102 mm</text>
+    <text x="500" y="574" fill="#25344a">100 mm</text>
+    <text x="310" y="87" fill="#3656ae" font-size="18">5 mm</text>
+    <text x="402" y="490" fill="#167451" font-size="18">6 mm</text>
+  </g>
+</svg>
