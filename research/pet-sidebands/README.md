@@ -1,5 +1,8 @@
 # PewCB: боковые стенки из PET вместо картона
 
+**Опубликованная страница:** [Русская версия](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/)
+**Языковая версия:** [中文 / Китайская версия](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/README.zh.html)
+
 Вместо [картонного корпуса PewCB](../../README.md):
 
 - Корпус: 100 × 100 × 45 мм. Обе рамки: 102 × 102 мм, выступ по 1 мм с каждой стороны.

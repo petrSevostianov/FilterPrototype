@@ -1,5 +1,8 @@
 # PewCB：用 PET 侧边条替代纸板侧壁
 
+**发布页面：** [中文版本](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/README.zh.html)
+**语言版本：** [Русский / 俄语版本](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/)
+
 [PewCB 纸板外壳](../../README.zh.md)的替代方案：
 
 - 壳体：100 × 100 × 45 mm。上下框架外形尺寸均为 102 × 102 mm，每侧外伸 1 mm。

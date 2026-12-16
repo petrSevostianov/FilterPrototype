@@ -1,5 +1,8 @@
 # Воздушный фильтр PewCB
 
+**Опубликованная страница:** [Русская версия](https://petrsevostianov.github.io/FilterPrototype/)
+**Языковая версия:** [中文 / Китайская версия](https://petrsevostianov.github.io/FilterPrototype/README.zh.html)
+
 ## Тип
 Одноразовый. Не подлежит очистке.
 

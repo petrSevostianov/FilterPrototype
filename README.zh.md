@@ -1,5 +1,8 @@
 # PewCB 空气过滤器
 
+**发布页面：** [中文版本](https://petrsevostianov.github.io/FilterPrototype/README.zh.html)
+**语言版本：** [Русский / 俄语版本](https://petrsevostianov.github.io/FilterPrototype/)
+
 ## 类型
 一次性。不可清洁。
 
