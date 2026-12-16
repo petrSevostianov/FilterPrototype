@@ -3,7 +3,9 @@
 **发布页面：** [中文版本](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/README.zh.html)
 **语言版本：** [Русский / 俄语版本](https://petrsevostianov.github.io/FilterPrototype/research/pet-sidebands/)
 
-[PewCB 纸板外壳](../../README.zh.md)的替代方案：
+[← 返回主文档：PewCB 纸板外壳过滤器](../../README.zh.md)
+
+本文档是主文档的补充，介绍采用 PET 侧壁、不使用纸板的 PewCB 过滤器方案。其余技术参数均见主文档。
 
 - 壳体：100 × 100 × 45 mm。上下框架外形尺寸均为 102 × 102 mm，每侧外伸 1 mm。
 - 四条硬质 PET 边条高 47 mm，其中壳体部分 45 mm，另有 2 mm 插入上部框架凹槽。

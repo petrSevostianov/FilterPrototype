@@ -74,6 +74,8 @@
 ## 处理
 使用后丢弃。
 
+[无纸板方案：PET 侧壁](./research/pet-sidebands/README.zh.md)
+
 ---
 
 ## 未解决问题
